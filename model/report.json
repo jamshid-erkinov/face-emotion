@@ -1,0 +1,40 @@
+{
+ "facts": {
+  "train": 26709,
+  "test": 7178,
+  "accuracy": 70.11702424073559,
+  "f1": 68.98311714781035,
+  "mb": 16.056053,
+  "base_accuracy": 37.87963220952912,
+  "base_f1": 29.061722424877644,
+  "detector": {
+   "train": 6000,
+   "val": 1000,
+   "map50": 75.06237818288866,
+   "map": 40.39659391224329,
+   "mb": 12.746216,
+   "precision": 83.58881875563571,
+   "recall": 73.43543702138896,
+   "f1": 78.18386280573517,
+   "base_precision": 70.70979335130278,
+   "base_recall": 20.781621336149986,
+   "base_f1": 32.12244897959184
+  }
+ },
+ "labels": [
+  "angry",
+  "disgusted",
+  "fearful",
+  "happy",
+  "neutral",
+  "sad",
+  "surprised"
+ ],
+ "input": {
+  "face": 112,
+  "mean": 0.5,
+  "std": 0.25,
+  "detector": 640
+ },
+ "data": "faces: WIDER FACE, CC BY-NC-ND 4.0; emotions: FER2013 images (mirror Teen-Different/Facial-Expression, marked MIT); detector: Ultralytics YOLOv8n, AGPL-3.0"
+}

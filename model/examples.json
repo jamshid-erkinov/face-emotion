@@ -1,0 +1,87 @@
+[
+ {
+  "file": "examples/group.jpg",
+  "faces": [
+   {
+    "x": 0.1875,
+    "y": 0.2727272727272727,
+    "true": "happy"
+   },
+   {
+    "x": 0.5,
+    "y": 0.2727272727272727,
+    "true": "surprised"
+   },
+   {
+    "x": 0.8125,
+    "y": 0.2727272727272727,
+    "true": "angry"
+   },
+   {
+    "x": 0.1875,
+    "y": 0.7272727272727273,
+    "true": "sad"
+   },
+   {
+    "x": 0.5,
+    "y": 0.7272727272727273,
+    "true": "neutral"
+   },
+   {
+    "x": 0.8125,
+    "y": 0.7272727272727273,
+    "true": "happy"
+   }
+  ]
+ },
+ {
+  "file": "examples/surprised.jpg",
+  "faces": [
+   {
+    "x": 0.5,
+    "y": 0.5,
+    "true": "surprised"
+   }
+  ]
+ },
+ {
+  "file": "examples/angry.jpg",
+  "faces": [
+   {
+    "x": 0.5,
+    "y": 0.5,
+    "true": "angry"
+   }
+  ]
+ },
+ {
+  "file": "examples/sad.jpg",
+  "faces": [
+   {
+    "x": 0.5,
+    "y": 0.5,
+    "true": "sad"
+   }
+  ]
+ },
+ {
+  "file": "examples/happy.jpg",
+  "faces": [
+   {
+    "x": 0.5,
+    "y": 0.5,
+    "true": "happy"
+   }
+  ]
+ },
+ {
+  "file": "examples/fearful.jpg",
+  "faces": [
+   {
+    "x": 0.5,
+    "y": 0.5,
+    "true": "fearful"
+   }
+  ]
+ }
+]
